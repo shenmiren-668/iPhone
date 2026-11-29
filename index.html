@@ -22,17 +22,28 @@ body {
   font-family: sans-serif;
   text-align:center;
   padding:30px 15px;
+  position: relative;
+}
+body::before{
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: -1;
+  pointer-events: none;
 }
 #wrapper{
   max-width:520px;
   margin:0 auto;
+  position: relative;
+  z-index: 1;
 }
 .logo {
   margin-bottom:16px;
 }
 .logo img {
-  width:80px;
-  height:80px;
+  width:70px;
+  height:70px;
   object-fit:cover;
   border-radius:50%;
   animation: logoSpin 6s linear infinite;
@@ -41,11 +52,20 @@ body {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
-/* 标题栏，带横线分隔 */
 .title-box{
   padding:10px 12px;
-  border-bottom: 1px solid rgba(255,255,255,0.35);
   margin-bottom:12px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius:8px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.35);
+}
+.title-box h1{
+  display:inline-block;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 4px;
+  letter-spacing: 2px;
 }
 .title-box h1 a{
   color:#fff;
@@ -54,17 +74,20 @@ body {
   font-weight:bold;
 }
 nav{
-  margin-bottom:14px;
-  border: 1px solid rgba(255,255,255,0.25);
-  border-radius:8px;
+  max-width: 88%;
+  margin: 0 auto 14px;
+  border: 1px solid #fff;
   overflow:hidden;
-  background:rgba(255,255,255,0.08);
+  background:rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 18px rgba(0,0,0,0.35);
 }
 nav ul{
   list-style:none;
 }
 nav ul li{
-  border-bottom:1px solid rgba(255,255,255,0.25);
+  border-bottom:1px solid #fff;
 }
 nav ul li:last-child{
   border-bottom:none;
@@ -76,28 +99,40 @@ nav ul li a{
   font-size:13px;
   font-weight:bold;
   text-decoration:none;
+  letter-spacing: 1px;
 }
 .tip-line{
-  padding:8px;
+  padding:10px;
   font-size:13px;
-  color:#eee;
+  color:#fff;
   margin-bottom:16px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border:1px solid #fff;
+  border-radius:8px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.35);
+  letter-spacing: 1px;
 }
 #noJumpBox {
   display:inline-block;
-  border:1px solid rgba(255,255,255,0.35);
-  border-radius:6px;
+  border:1px solid #fff;
   padding:9px 14px;
   color:#fff;
   font-size:13px;
   font-weight:bold;
   line-height:1.7;
-  background:rgba(255,255,255,0.08);
+  background:rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 18px rgba(0,0,0,0.35);
+  letter-spacing: 1px;
 }
 footer{
   margin-top:32px;
   font-size:12px;
   opacity:0.8;
+  letter-spacing: 1px;
 }
 footer a{
   color:#fff;
@@ -139,19 +174,29 @@ marquee{
 		<img src="./dd.jpg">
 	</div>
 	<div class="title-box">
-		<h1><a href="#">此站即将停用-更换新官网⬇️</a></h1>
+		<h1><a href="#">此站即将停用-更换新官网⬇️</a></h1>
+	<br>
+	<br>
 	</div>
 	<nav>
 	<ul>
 <li><a href="http://slos.cc/cn">点下方跳转⬇️⬇️⬇️⬇️⬇️⬇️</a></li>
 <li><a href="http://www.hfhb.help/cn">●新官网-线路1✔️</a></li>
 <li><a href="http://slos.cc/cn">g新官网-线路2✔️</a></li>
-<li><a href="http://www.hfhb.vip/cn">c新官网-线路3✔️</a></li>
-<li><a href="http://yy.hfhb.vip/cn">cloud新官网-线路4✔️</a></li>
+<li><a href="http://www.hfhb.vip/cn">cloud新官网-线路3✔️</a></li>
 </ul>
 	</nav>
-	<div class="tip-line">因各地网络环境不同-如果某个线路打不开，换其他线路即可</div>
+	<div class="tip-line">因各地区网络环境不同-如果某个线路打不开，换其他线路下载</div>
 	</header>
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 <div id="noJumpBox">
 😡牢记地址，截图保存 ⬇️⬇️⬇️<br>
